@@ -13,7 +13,7 @@
 
 Summary:	Rapid spam filtering system
 Name:		rspamd
-Version:	4.3.2
+Version:	4.3.3
 Release:	1
 Group:		System/Servers
 License:	BSD-2-Clause
@@ -30,7 +30,7 @@ BuildRequires:	pkgconfig(glib-2.0)
 BuildRequires:	pkgconfig(libevent)
 BuildRequires:	pkgconfig(libcrypto)
 BuildRequires:	pkgconfig(libssl)
-BuildRequires:	pkgconfig(libpcre)
+BuildRequires:	pkgconfig(libpcre2-8)
 BuildRequires:	pkgconfig(luajit)
 BuildRequires:	pkgconfig(fann)
 BuildRequires:	pkgconfig(fmt)
