@@ -13,7 +13,7 @@
 
 Summary:	Rapid spam filtering system
 Name:		rspamd
-Version:	4.3.3
+Version:	4.3.4
 Release:	1
 Group:		System/Servers
 License:	BSD-2-Clause
